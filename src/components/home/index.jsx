@@ -1,7 +1,6 @@
 import './index.css';
 import Header from '../header';
-import jobImg from '../../assets/undraw_job_hunt.svg'
-// import from '../../assets/undraw_job_hunt.svg';
+import jobImg from '../../assets/undraw_job_hunt.svg';
 import { Link } from 'react-router-dom';
 const Home = () => {
 
