@@ -1,0 +1,6 @@
+.filterSec {
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: fit-content;
+}

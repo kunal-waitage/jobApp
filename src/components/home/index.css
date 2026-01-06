@@ -1,0 +1,21 @@
+.div {
+  width: 30%;
+  margin-left: 200px;
+}
+.h1 {
+  font-size: 54px;
+}
+
+p {
+  font-size: large;
+}
+
+.homePage {
+  display: flex;
+  justify-content: space-around;
+}
+
+.svg {
+  /* width: 50%; */
+  height: 70vh;
+}

@@ -1,0 +1,9 @@
+.userprofile {
+  padding: 20px;
+  background-color: rgb(201, 230, 242);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  color: #2c0234;
+}

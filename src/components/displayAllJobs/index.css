@@ -1,0 +1,15 @@
+.mainJobList {
+  border: 1px solid rgb(203, 203, 203);
+  border-radius: 20px;
+  border-top: 0;
+  border-left: 0;
+}
+
+.Link {
+  color: black;
+}
+
+.Link:hover {
+  text-decoration: none;
+  color: black;
+}
